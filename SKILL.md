@@ -1,5 +1,7 @@
 ---
 name: update-shared-drive-document
+metadata:
+  version: 1.0.0
 description: 科展作品書修改後逐章整合與檢查完整性；研究完成時以學生觀點統整全文、查核最新 APA 與當屆篇幅排版規定，補充說明用紅字。完成後更新 Google Drive 原共編檔，保留學生權限與連結並讀回驗證。適用於科展作品書整編、定稿或共編更新。
 ---
 
